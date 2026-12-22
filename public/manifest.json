@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "LIFE WORLD — 3D Open World Life Simulator",
+  "short_name": "LIFE WORLD",
+  "description": "Offline 3D open-world life simulator with city, home, businesses, pets, farm, and vehicles.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "theme_color": "#1e3a5f",
+  "background_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

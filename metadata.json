@@ -1,0 +1,6 @@
+{
+  "name": "LIFE WORLD",
+  "description": "An offline 3D open-world life simulator with a connected city, customizable characters, home decorating, businesses, pets, farming, vehicles, and shared economy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
