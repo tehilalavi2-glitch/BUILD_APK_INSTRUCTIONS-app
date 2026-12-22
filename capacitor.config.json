@@ -2,7 +2,6 @@
   "appId": "com.lifeworld.offline",
   "appName": "LIFE WORLD",
   "webDir": "dist",
-  "bundledWebRuntime": false,
   "server": {
     "androidScheme": "http"
   },
