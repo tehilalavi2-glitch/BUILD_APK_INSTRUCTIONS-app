@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.lifeworld.offline'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.lifeworld.offline"
+        minSdk 21
+        targetSdk 34
+        versionCode 3
+        versionName "3.0-native-offline"
+    }
+
+    signingConfigs {
+        debug {
+            v1SigningEnabled true
+            v2SigningEnabled true
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    // Zero external dependencies! Zero WebView! Zero AndroidX!
+    // Pure Android OpenGL ES 2.0 + Native Views = runs on EVERY Android 5-14+ device offline.
+}

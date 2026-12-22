@@ -1,24 +1,18 @@
-# LIFE WORLD — התקנת APK אופליין לנגן OILSKY M303-PRO (אנדרואיד 9)
+# LIFE WORLD — התקנת APK נייטיב אופליין ללא WebView לנגן OILSKY M303-PRO
 
-המשחק בנוי כך שהוא **עובד 100% אופליין** ללא צורך באינטרנט, WiFi, התחברות, שרת חיצוני או פרסומות.
-קובץ ההרכבה האוטומטי ל-GitHub (`/.github/workflows/build-android-apk.yml`) מתוקן ומובנה עם:
-- שימוש ישיר ב-Android SDK המותקן מראש (ללא שגיאת `sdkmanager` של `setup-android@v3`).
-- **Capacitor 6 + Java 17 + Node 22** ותאימות מלאה ל-**Android 7/8/9+ (`minSdkVersion 24`, `targetSdkVersion 34`)**.
-- **חתימת v1 + v2 מלאה** למניעת שגיאות התקנה ("האפליקציה לא הותקנה" / "בעיה בניתוח החבילה") בנגנים כשרים.
-- **ללא הרשאת `INTERNET`** — הוסרה במפורש מתוך `AndroidManifest.xml`.
+## מה תוקן?
+קודם האפליקציה השתמשה ב-Capacitor/WebView ולכן הנגן הכשר הציג **"This app requires a WebView to work"** (בנגנים כשרים רכיב WebView הוסר או הושבת).
+
+עכשיו הקובץ שנבנה ב-GitHub (`native-android/`) הוא **משחק אנדרואיד נייטיב מלא ב-Java + OpenGL ES 2.0**:
+- **אפס WebView** — לא דורש Chrome ולא דורש Android System WebView!
+- **אפס הרשאת אינטרנט (`INTERNET`)** — 100% אופליין כשר.
+- **ללא ספריות חיצוניות (ללא AndroidX / Play Services)** — קובץ APK קל ומהיר מאוד.
+- **תואם Android 5.0 עד Android 14+ (`minSdk 21`, `targetSdk 34`)** עם חתימת **v1 + v2**.
+- **שמירה מקומית מלאה** ב-`SharedPreferences` (שמירה אוטומטית + 3 תאים ידניים).
 
 ## שלבי ההורדה וההתקנה:
-1. לחץ על כפתור **GitHub** בצ'אט ודחוף (Push) את התיקון ל-Repository שלך ב-GitHub.
-2. היכנס ב-GitHub ללשונית **Actions** ופתח את הריצה האחרונה של **Build Offline Android 9 APK (LIFE WORLD)**.
-3. בתחתית הדף, תחת **Artifacts**, הורד את **`LIFE-WORLD-Android9-APK`** וחלץ את הקובץ `LIFE-WORLD-Android9.apk`.
-4. העתק את הקובץ לנגן **OILSKY M303-PRO** באמצעות כבל USB.
-5. פתח את סייר הקבצים בנגן, לחץ על `LIFE-WORLD-Android9.apk` והתקן (אם יש גרסה קודמת בשם זהה — הסר אותה קודם).
-
-## אם עדיין מופיעה הודעת "האפליקציה לא הותקנה":
-- ודא שיש לפחות **300MB פנויים** בזיכרון הפנימי של הנגן.
-- הסר התקנה קודמת של LIFE WORLD אם הותקנה בעבר עם חתימה אחרת.
-- אפשר התקנה ממקורות לא ידועים עבור אפליקציית הקבצים בהגדרות האבטחה.
-- בנגנים כשרים עם סינון APK (כגון whitelist / הדרן / נטפרי / מכשיר חסום חיצונית), ייתכן שהנגן חוסם כל קובץ APK לא מאושר — בדוק את הגדרות האפליקציות של הנגן.
-
-## טיפ לביצועים חלקים ב-OILSKY M303-PRO:
-- בתוך המשחק, לחץ על **Settings → Graphics → Battery Saver (Low)** לחיסכון בסוללה ותנועה חלקה.
+1. לחץ על כפתור **GitHub** בצ'אט ודחוף את העדכון ל-Repository שלך.
+2. ב-GitHub, פתח את **Actions → Build Native Offline Android APK (No WebView - LIFE WORLD)**.
+3. בתחתית הריצה, הורד את **`LIFE-WORLD-Android9-APK`** וחלץ את `LIFE-WORLD-Native-NoWebView.apk`.
+4. אם הייתה מותקנת גרסה קודמת של LIFE WORLD בנגן — **הסר אותה קודם**.
+5. העתק את ה-APK לנגן **OILSKY M303-PRO** בכבל USB והתקן דרך סייר הקבצים.

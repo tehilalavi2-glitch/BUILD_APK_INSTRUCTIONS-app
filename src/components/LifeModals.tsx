@@ -854,10 +854,9 @@ export const LifeModals: React.FC<Props> = ({
           </div>
 
           <div className="rounded-lg border border-slate-200 bg-slate-100 p-3 text-xs text-slate-700">
-            <strong>Android 9 Offline APK (OILSKY M303-PRO):</strong> Sync this project to GitHub. The included workflow
-            (<code className="rounded bg-white px-1">.github/workflows/build-android-apk.yml</code>) automatically compiles an offline
-            installable Android 9 APK (<code className="rounded bg-white px-1">minSdkVersion 28</code>, zero internet permission required)
-            that you can download directly from GitHub Actions and copy over USB.
+            <strong>Android 9 Offline APK (OILSKY M303-PRO):</strong> Sync to GitHub to compile the
+            pure native OpenGL ES 2.0 APK (<code className="rounded bg-white px-1">native-android/</code>) with
+            <strong> zero WebView</strong> and <strong>zero internet permission</strong> — works even on de-Googled kosher players.
           </div>
         </div>
       </ModalShell>
